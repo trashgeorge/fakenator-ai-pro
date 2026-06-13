@@ -40,23 +40,17 @@ Além da classificação, o sistema explica os fatores que influenciaram a decis
 
 ### Tela Inicial
 
-> Adicione aqui uma imagem da tela principal
+<img width="1919" height="910" alt="Home png" src="https://github.com/user-attachments/assets/2861c723-8293-4a28-8be8-a994937f8347" />
 
-```md
-![Tela Inicial](images/home.png)
-```
 
 ### Resultado da Análise
 
-```md
-![Resultado](images/resultado.png)
-```
+<img width="565" height="903" alt="Resultado 2 png" src="https://github.com/user-attachments/assets/c5717f14-aeba-41e1-bc0f-4980f9e4c21c" />
+
 
 ### Gráfico de Impacto
 
-```md
-![Gráfico](images/grafico.png)
-```
+<img width="521" height="562" alt="Grafico png" src="https://github.com/user-attachments/assets/75085eb4-ee1a-45ef-81ec-b360dc7a653c" />
 
 ---
 
